@@ -1,10 +1,3 @@
-Welcome to the Goby wiki, a collection of information about the Goby.
-
-## Contributing
-- This wiki is open to editing by any member of the Goby community with a GitHub account.
-- If you would like to add a new page, please first open an issue in the [Goby issue tracker](https://github.com/gobysec/Goby/issues) with the prefix 'wiki' to propose the addition. Clearly state why the content does not fit into any of the existing pages.
-- Because renaming of pages in the wiki can break external links, please open an issue before renaming or removing any wiki page.
-
 # 目录
 
 - Goby入门
@@ -12,17 +5,18 @@ Welcome to the Goby wiki, a collection of information about the Goby.
 - 进一步了解Goby
 - 参与Goby项目
 
-# Goby入门
+# 0x001 Goby入门
 
-- 下载
+- [下载](https://github.com/gobysec/Goby/releases)
 - 安装
+- [FAQ](https://gobies.org/faq.html)
 
-# 使用Goby
+# 0x002 使用Goby
 
 #### 资产收集
 
 - 资产扫描
-  - 新建扫描任务
+  - [新建扫描任务](https://github.com/gobysec/Goby/wiki/%E6%96%B0%E5%BB%BA%E6%89%AB%E6%8F%8F%E4%BB%BB%E5%8A%A1)
   - 历史扫描任务
 - 端口扫描
   - 预置场景端口组
@@ -68,7 +62,7 @@ Welcome to the Goby wiki, a collection of information about the Goby.
 
 您可以使用一下资源来了解更多信息。
 
-- 演示视频
+- [演示视频](https://gobies.org/features.html)
 - 文章
 
 # 参与Goby项目
@@ -76,4 +70,4 @@ Welcome to the Goby wiki, a collection of information about the Goby.
 - 贡献PoC
   - 首选阅读PoC贡献准则
 - 报告问题
-  - 错误报告及功能优化建议使用[GitHub问题跟踪器](https://github.com/gobysec/Goby/issues)提交
+  - 错误报告及功能优化建议使用[GitHub问题跟踪器](https://github.com/gobysec/Goby/issues)提交````
