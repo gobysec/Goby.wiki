@@ -72,5 +72,6 @@
 
 - 贡献PoC
   - 首选阅读PoC贡献准则
+  - 自定义PoC中 Query Rule [规范准则](https://github.com/gobysec/Goby/wiki/Query-Rule)
 - 报告问题
   - 错误报告及功能优化建议使用[GitHub问题跟踪器](https://github.com/gobysec/Goby/issues)提交````
