@@ -107,7 +107,7 @@ tongda OA action_upload.php file upload getshell
 http://ip:port/index.php?s=/Index/\think\app/invokefunction&function=call_user_func_array&vars[0]=phpinfo&vars[1][]=-1
 ```
 
-![image-20210323121819073](img/3.png)
+![image-20210323121819073](https://z3.ax1x.com/2021/03/25/6Lh3LV.png)
 
 ![image-20210323122937264](https://z3.ax1x.com/2021/03/25/6L2H2t.png)
 
@@ -566,7 +566,7 @@ func(exp *jsonvul.JsonVul, u *httpclient.FixUrl, ss *scanconfig.SingleScanConfig
 
 PoC 函数的返回值是 true 或 false 以表明是否存在漏洞。另外一点就是 PoC 函数该如何从框架中获取到传入的目标参数。
 
-![image-20210322162540589](https://z3.ax1x.com/2021/03/25/6L2z5j.png)
+![image-20210323192023424](https://z3.ax1x.com/2021/03/25/6LR9Gn.png)
 
 如图，在 FixUrl 结构体中就可以获取到关于测试目标的所有信息：
 
@@ -592,7 +592,7 @@ func(expResult *jsonvul.ExploitResult, ss *scanconfig.SingleScanConfig) *jsonvul
 
 Exp 函数的返回值是 expResult 的变量值，其中的 expResult.Success 用以表明漏洞是否利用成功，expResult.Output 用以存储需要输出要前端的值，expResult .HostInfo 可以获取到扫描目标的信息。
 
-![image-20210323192023424](https://z3.ax1x.com/2021/03/25/6LR9Gn.png)
+![image-20210322162540589](https://z3.ax1x.com/2021/03/25/6L2z5j.png)
 
 #### 更多介绍
 
