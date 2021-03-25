@@ -179,7 +179,7 @@ http://ip:port/index.php?s=/Index/\think\app/invokefunction&function=call_user_f
 
 Goby 中的漏洞一定要有 Exp，以验证漏洞的实际效果。在生成的 JSON 文件内容中，我们需要添加 HasExp、ExpParams 和 ExploitSteps 等字段来表达 Exp 的漏洞逻辑。每个字段的介绍如下：
 
-```json
+```javascript
 "HasExp": true				// 是否录入 Exp，如有 Exp，Goby 在扫描到漏洞后会展现出 verify 按钮用以执行 Exp 验证漏洞
 "ExpParams": [				// 前端需要传递给 Exp 的参数，如要执行的命令
     {
