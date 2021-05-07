@@ -74,4 +74,4 @@
   - 首选阅读[Goby 漏洞编写指南](https://github.com/gobysec/Goby/wiki/Vulnerability-writing-guide)
   - 自定义PoC中 Query Rule [规范准则](https://github.com/gobysec/Goby/wiki/Query-Rule)
 - 报告问题
-  - 错误报告及功能优化建议使用[GitHub问题跟踪器](https://github.com/gobysec/Goby/issues)提交````
+  - 错误报告及功能优化建议使用[GitHub问题跟踪器](https://github.com/gobysec/Goby/issues)提交
