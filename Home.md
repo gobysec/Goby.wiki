@@ -71,6 +71,7 @@
 # 参与Goby项目
 
 - 贡献PoC
+  - [Goby Exp 计划](https://github.com/gobysec/Goby/wiki/Goby-Exp-%E8%AE%A1%E5%88%92%E4%BB%8B%E7%BB%8D)
   - 首选阅读[Goby 漏洞编写指南](https://github.com/gobysec/Goby/wiki/Vulnerability-writing-guide(%E6%BC%8F%E6%B4%9E%E7%BC%96%E5%86%99%E6%8C%87%E5%8D%97))
   - 自定义PoC中 Query Rule [规范准则](https://github.com/gobysec/Goby/wiki/Query-Rule(Goby-Query-%E7%BC%96%E5%86%99%E6%8C%87%E5%8D%97))
 - 报告问题
