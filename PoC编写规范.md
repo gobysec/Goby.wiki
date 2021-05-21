@@ -22,7 +22,7 @@ http://ip:port/index.php?s=/Index/\think\app/invokefunction&function=call_user_f
 ​	通过`echo`一段随机数，然后在`body`中匹配那段随机数存在误报场景，如下通过`httpbin.org`这个网站简单模拟一下误报场景。
 
 
-
+[image-20210521111125949]()
 
 ### 通用性
 
