@@ -1,79 +1,75 @@
-# 目录
+# Directory
 
-- Goby入门
-- 使用Goby
-- 进一步了解Goby
-- 参与Goby项目
+- How to get Goby
+- Novice usage of Goby
+- Advanced usage of Goby 
+- Build Goby's extension ecology together
 
-# 0x001 Goby入门
+# 0x001 How to get Goby
 
-- [下载](https://github.com/gobysec/Goby/releases)
-- 安装
+- [Download link](https://github.com/gobysec/Goby/releases)
+- Install
 - [FAQ](https://gobies.org/faq.html)
 
-# 0x002 使用Goby
+# 0x002 Novice usage of Goby
 
-#### 资产收集
+#### Asset collection
 
-- 资产扫描
-  - [新建扫描任务](https://github.com/gobysec/Goby/wiki/%E6%96%B0%E5%BB%BA%E6%89%AB%E6%8F%8F%E4%BB%BB%E5%8A%A1)
-  - 历史扫描任务
-- 端口扫描
-  - 预置场景端口组
-  - 自定义端口组
-- 协议识别
-- 产品识别
-  - 分类识别：网络产品、安全产品、物联网设备、办公外设、企业应用、系统软件、支撑系统
-  - 分层识别：硬件层、系统层、服务层、支撑层、应用层
-  - 厂商识别
-- 代理扫描
-- 域名扫描
-  - 自动爬取子域名
-  - FOFA查询子域名
+- Asset scan
+  - [Create a scan task](https://github.com/gobysec/Goby/wiki/%E6%96%B0%E5%BB%BA%E6%89%AB%E6%8F%8F%E4%BB%BB%E5%8A%A1)
+  - Historical scan tasks
+- Port scan
+  - Built-in scenario port group
+  - Custom port group
+- Protocol identification
+- Device Identification
+  - Classification recognition：`Network devices`, `Network Security products`,`IoT devices`,  `office devices`,`Enterprise applications`, `System software`, `Support systems`
+  - Layer recognition：`Hardware` , `System` , `Service` , `Support` , `Application` 
+  - Vendor identification
+- Proxy scan
+- Domain scan
+  - Automatically crawl subdomains
+  - Query subdomains based on FOFA
 - Web Finder
-- 深度测试
-- 网站截图
-- Ping网关
+- Deep assessment
+- Website screenshot
+- Ping gateway
 
-#### 漏洞检测
+#### Vulnerability Detection
 
-- 漏洞扫描
-  - 漏洞批量扫描
-  - 漏洞单扫
+- Vulnerability Scan
+  - Batch vulnerability scan
+  - Single vulnerability scan
+- Custom PoC
+- Custom dict
+- Vulnerability exploit
+- Remote session
 
-- 自定义PoC
-- 自定义字典
-- 漏洞利用
-- 远程会话
+#### Vulnerability Report
 
-#### 报告
+- Data Statistics and Analysis
+  - IP matrix
+  - Network structure diagram 
+- Export report 
 
-- 数据统计及分析
-  - IP矩阵图
-  - 网络结构图
-- 导出报告
+#### Command line mode
 
-#### CMD模式
-
-- CS结构
+- C/S architecture 
 - Goby-cmd
 
-#### 扩展程序
-- 开发文档
+#### Extension 
 
-# 进一步了解Goby
+- Development documentation
 
-您可以使用一下资源来了解更多信息。
+# 0x003 Learn more about Goby
 
-- [演示视频](https://gobies.org/features.html)
-- 文章
+You can use the following resources to learn more about Goby.
 
-# 参与Goby项目
+- [Demo Video](https://gobies.org/features.html)
+- Related articles
 
-- 贡献PoC
-  - [Goby Exp 计划](https://github.com/gobysec/Goby/wiki/Goby-Exp-project)
-  - 首选阅读[Goby 漏洞编写指南](https://github.com/gobysec/Goby/wiki/Vulnerability-writing-guide)
-  - 自定义PoC中 Query Rule [规范准则](https://github.com/gobysec/Goby/wiki/Query-Rule-Guide)
-  - PoC [编写建议](https://github.com/gobysec/Goby/wiki/PoC-writing-suggestions)
-- 报告问题
-  - 错误报告及功能优化建议使用[GitHub问题跟踪器](https://github.com/gobysec/Goby/issues)提交
+# 0x004 Participate in Goby project
+
+- Report issue
+  - If you want to submit error reports and feature optimization, we recommend that you use [GitHub issue tracking](https://github.com/gobysec/Goby/issues).
+  - Telegram: http://t.me/gobies
